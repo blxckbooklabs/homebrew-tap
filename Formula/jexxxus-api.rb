@@ -14,7 +14,8 @@ class JexxxusApi < Formula
       cd "packages/jexxxus-api" do
         system "npx", "tsc"
       end
-      system "pnpm", "prune", "--prod", "--ignore-scripts"
+      # Remove dev-only rollup native binaries that trigger Homebrew Mach-O HeaderPadError
+      Dir.glob("node_modules/.pnpm/@rollup*").each { |p| rm_r(p) }
     end
 
     (bin/"jexxxus-api").write <<~EOS
