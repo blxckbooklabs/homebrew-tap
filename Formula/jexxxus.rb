@@ -3,8 +3,8 @@ require "language/node"
 class Jexxxus < Formula
   desc "Native CLI agent and BLXCKCHAT control plane for the JEXXXUS Ecosystem"
   homepage "https://github.com/blxckbooklabs/jexxx.us-cli"
-  url "https://registry.npmjs.org/@jexxxus/cli/-/cli-1.3.1.tgz"
-  sha256 "130d2da808c15e1b7d14528e9bc4afb3d5978f151e7f46914b23f7d8b4e2e8dc"
+  url "https://registry.npmjs.org/@jexxxus/cli/-/cli-1.3.2.tgz"
+  sha256 "2975225f0f42983e428b48e8ab995823fec2d4266487742b005866aed260eb60"
   license "ISC"
 
   depends_on "node"

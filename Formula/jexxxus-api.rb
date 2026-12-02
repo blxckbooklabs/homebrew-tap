@@ -10,7 +10,7 @@ class JexxxusApi < Formula
   def install
     libexec.install Dir["*"]
     cd libexec do
-      system "pnpm", "install", "--frozen-lockfile"
+      system "pnpm", "install", "--frozen-lockfile", "--ignore-scripts"
       cd "packages/jexxxus-api" do
         system "npx", "tsc"
       end
