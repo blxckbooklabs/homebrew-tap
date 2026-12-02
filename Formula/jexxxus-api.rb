@@ -14,6 +14,7 @@ class JexxxusApi < Formula
       cd "packages/jexxxus-api" do
         system "npx", "tsc"
       end
+      system "pnpm", "prune", "--prod", "--ignore-scripts"
     end
 
     (bin/"jexxxus-api").write <<~EOS
